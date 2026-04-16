@@ -1,0 +1,355 @@
+html, body, h1, h2, ul, li, a, figure {
+    margin: 0;
+    padding: 0;
+    font-family: Calibri, Arial, Helvetica, sans-serif;
+}
+header {
+    background-color: #23374F;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 8px;
+    padding-left: 50px;
+}
+.header_izquierda {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.logo {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    border: 3px solid #ffffff;
+    background-color: #ffffff;
+}
+
+.nombre_empresa {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: bold;
+}
+.header_derecha {
+    display: flex;
+    gap: 30px;
+}
+
+.header_derecha a {
+    color: #00bfff;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.header_derecha a:hover {
+    color: #ffffff;
+}
+nav {
+    background-color: #d5d5d5;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 50px;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    font-size: 20px;
+    text-decoration: none;
+    padding-left: 10px;
+    padding-right: 15px;
+    color: #4d4d4d;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background-color: #ffffff;
+    color: #000000;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    text-decoration: underline;
+}
+
+main article {
+    padding-top: 10px;
+    padding-bottom: 20px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+main article h1 {
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+main article h2 {
+    font-size: 28px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+main article p {
+    font-size: 22px;
+    text-align: justify;
+    margin-bottom: 10px;
+}
+
+main article label {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #23374F;
+    color: #ffffff;
+    text-align: center;
+    font-size: 25px;
+    padding-top: 25px;
+    padding-bottom: 25px;
+}
+.imagen_principal {
+    width: 100%;
+    border: 2px solid #000000;
+    margin-bottom: 15px;
+}
+
+.imagen_principal img {
+    width: 100%;
+    height: 350px;
+    object-fit: fill;
+    display: block;
+}
+
+.seccion_empresa {
+    display: flex;
+    gap: 20px;
+    border: 2px solid #000000;
+    padding: 20px;
+    margin: 15px 20px;
+}
+.caja_gerente {
+    border: 2px solid #000000;
+    width: 260px;
+    min-width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    text-align: center;
+}
+
+.caja_gerente img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border: 1px solid #000;
+    margin-bottom: 10px;
+}
+
+.caja_gerente p {
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.caja_datos {
+    border: 2px solid #000000;
+    flex: 1;
+    padding: 25px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+}
+.seccion_representativa {
+    border: 2px solid #000000;
+    padding: 20px;
+    margin: 15px 20px;
+}
+
+.caja_imagen_rep {
+    border: 2px solid #000000;
+}
+
+.caja_imagen_rep img {
+    width: 100%;
+    height: 400px;
+    object-fit: fill;
+    display: block;
+}
+.caja_datos p {
+    font-size: 20px;
+}
+
+.seccion_login {
+    border: 2px solid #000000;
+    padding: 40px 20px;
+    margin: 15px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.caja_login h1 {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.caja_login label {
+    font-size: 20px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 6px;
+    margin-top: 15px;
+}
+.imagen_tema {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 2px solid black;
+    width: 100%;
+}
+
+.controles {
+    width: 100%;
+    height: 50px;
+    font-size: 20px;
+    font-style: italic;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+.camposRadio {
+    font-size: 20px;
+    font-style: italic;
+    border-radius: 15px;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+.boton {
+    width: 150px;
+    height: 50px;
+    font-size: 20px;
+    background-color: #23374F;
+    color: #ffffff;
+    border-radius: 15px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-left: 5px;
+    margin-right: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background-color: #4d7aad;
+}
+
+.contenedor_galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.caja_producto {
+    width: 300px;
+    border: 2px solid #23374F;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.caja_producto h2 {
+    font-size: 22px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.caja_producto p {
+    font-size: 18px;
+    text-align: justify;
+    margin-bottom: 8px;
+}
+
+.img_producto {
+    width: 75%;
+    height: 200px;
+    border: 2px solid #000000;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.precio {
+    font-size: 22px;
+    font-weight: bold;
+    color: #23374F;
+    text-align: center;
+}
+
+.controles_galeria {
+    width: 80px;
+    height: 40px;
+    font-size: 18px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 5px;
+    border: 2px solid #23374F;
+}
+
+@media screen and (max-width: 800px) {
+
+    header {
+        padding-left: 0;
+    }
+
+    header img {
+        width: 200px;
+        display: block;
+        margin: auto;
+    }
+
+    nav {
+        padding-left: 0;
+        text-align: center;
+    }
+
+    nav ul li a {
+        font-size: 16px;
+        padding-left: 6px;
+        padding-right: 6px;
+    }
+
+    footer {
+        font-size: 18px;
+    }
+
+    .caja_producto {
+        width: 100%;
+    }
+
+    .img_producto {
+        height: 150px;
+    }
+
+    .controles {
+        font-size: 16px;
+    }
+
+    .boton {
+        width: 120px;
+        font-size: 16px;
+    }
+
+}
